@@ -1,38 +1,23 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.weather-app {
+  max-width: 800px;
+  margin: 2rem auto;
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(145deg, #0b2b40, #1a3f2c);
+  border-radius: 2rem;
+  padding: 1.5rem;
   color: white;
+  box-shadow: 0 20px 35px rgba(0,0,0,0.3);
 }
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
+.search-section { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+input { flex: 2; padding: 0.6rem; border-radius: 2rem; border: none; background: rgba(255,255,255,0.2); color: white; }
+button { background: rgba(0,0,0,0.5); border: none; padding: 0.6rem 1rem; border-radius: 2rem; color: white; cursor: pointer; }
+button.active { background: #facc15; color: #0f172a; }
+.preferences { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; margin-bottom: 1rem; background: rgba(0,0,0,0.3); padding: 0.5rem 1rem; border-radius: 3rem; }
+.temp { font-size: 4rem; font-weight: bold; }
+.current { text-align: center; }
+.details { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px,1fr)); gap: 0.8rem; margin: 1.5rem 0; }
+.forecast-grid { display: flex; gap: 1rem; overflow-x: auto; }
+.forecast-card { background: rgba(255,255,255,0.15); padding: 0.8rem; border-radius: 1.5rem; text-align: center; min-width: 100px; }
+.loader { text-align: center; margin: 1rem 0; }
+.error { background: #dc2626cc; padding: 0.5rem; border-radius: 2rem; text-align: center; margin: 1rem 0; }
+@media (max-width: 600px) { .weather-app { margin: 1rem; padding: 1rem; } }
